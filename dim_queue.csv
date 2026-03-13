@@ -1,0 +1,151 @@
+queue_id,queue_name,lob,channel
+201,Sales,Consumer,Voice
+202,Support,Consumer,Voice
+203,Retention,Business,Voice
+204,Chat Support,Consumer,Chat
+205,Support Queue 1,Business,Chat
+206,Retention Queue 2,Enterprise,Voice
+207,Billing Queue 3,Consumer,Chat
+208,Customer Care Queue 4,Business,Voice
+209,Sales Queue 5,Enterprise,Chat
+210,Support Queue 6,Consumer,Voice
+211,Retention Queue 7,Business,Chat
+212,Billing Queue 8,Enterprise,Voice
+213,Customer Care Queue 9,Consumer,Chat
+214,Sales Queue 10,Business,Voice
+215,Support Queue 11,Enterprise,Chat
+216,Retention Queue 12,Consumer,Voice
+217,Billing Queue 13,Business,Chat
+218,Customer Care Queue 14,Enterprise,Voice
+219,Sales Queue 15,Consumer,Chat
+220,Support Queue 16,Business,Voice
+221,Retention Queue 17,Enterprise,Chat
+222,Billing Queue 18,Consumer,Voice
+223,Customer Care Queue 19,Business,Chat
+224,Sales Queue 20,Enterprise,Voice
+225,Support Queue 21,Consumer,Chat
+226,Retention Queue 22,Business,Voice
+227,Billing Queue 23,Enterprise,Chat
+228,Customer Care Queue 24,Consumer,Voice
+229,Sales Queue 25,Business,Chat
+230,Support Queue 26,Enterprise,Voice
+231,Retention Queue 27,Consumer,Chat
+232,Billing Queue 28,Business,Voice
+233,Customer Care Queue 29,Enterprise,Chat
+234,Sales Queue 30,Consumer,Voice
+235,Support Queue 31,Business,Chat
+236,Retention Queue 32,Enterprise,Voice
+237,Billing Queue 33,Consumer,Chat
+238,Customer Care Queue 34,Business,Voice
+239,Sales Queue 35,Enterprise,Chat
+240,Support Queue 36,Consumer,Voice
+241,Retention Queue 37,Business,Chat
+242,Billing Queue 38,Enterprise,Voice
+243,Customer Care Queue 39,Consumer,Chat
+244,Sales Queue 40,Business,Voice
+245,Support Queue 41,Enterprise,Chat
+246,Retention Queue 42,Consumer,Voice
+247,Billing Queue 43,Business,Chat
+248,Customer Care Queue 44,Enterprise,Voice
+249,Sales Queue 45,Consumer,Chat
+250,Support Queue 46,Business,Voice
+251,Retention Queue 47,Enterprise,Chat
+252,Billing Queue 48,Consumer,Voice
+253,Customer Care Queue 49,Business,Chat
+254,Sales Queue 50,Enterprise,Voice
+255,Support Queue 51,Consumer,Chat
+256,Retention Queue 52,Business,Voice
+257,Billing Queue 53,Enterprise,Chat
+258,Customer Care Queue 54,Consumer,Voice
+259,Sales Queue 55,Business,Chat
+260,Support Queue 56,Enterprise,Voice
+261,Retention Queue 57,Consumer,Chat
+262,Billing Queue 58,Business,Voice
+263,Customer Care Queue 59,Enterprise,Chat
+264,Sales Queue 60,Consumer,Voice
+265,Support Queue 61,Business,Chat
+266,Retention Queue 62,Enterprise,Voice
+267,Billing Queue 63,Consumer,Chat
+268,Customer Care Queue 64,Business,Voice
+269,Sales Queue 65,Enterprise,Chat
+270,Support Queue 66,Consumer,Voice
+271,Retention Queue 67,Business,Chat
+272,Billing Queue 68,Enterprise,Voice
+273,Customer Care Queue 69,Consumer,Chat
+274,Sales Queue 70,Business,Voice
+275,Support Queue 71,Enterprise,Chat
+276,Retention Queue 72,Consumer,Voice
+277,Billing Queue 73,Business,Chat
+278,Customer Care Queue 74,Enterprise,Voice
+279,Sales Queue 75,Consumer,Chat
+280,Support Queue 76,Business,Voice
+281,Retention Queue 77,Enterprise,Chat
+282,Billing Queue 78,Consumer,Voice
+283,Customer Care Queue 79,Business,Chat
+284,Sales Queue 80,Enterprise,Voice
+285,Support Queue 81,Consumer,Chat
+286,Retention Queue 82,Business,Voice
+287,Billing Queue 83,Enterprise,Chat
+288,Customer Care Queue 84,Consumer,Voice
+289,Sales Queue 85,Business,Chat
+290,Support Queue 86,Enterprise,Voice
+291,Retention Queue 87,Consumer,Chat
+292,Billing Queue 88,Business,Voice
+293,Customer Care Queue 89,Enterprise,Chat
+294,Sales Queue 90,Consumer,Voice
+295,Support Queue 91,Business,Chat
+296,Retention Queue 92,Enterprise,Voice
+297,Billing Queue 93,Consumer,Chat
+298,Customer Care Queue 94,Business,Voice
+299,Sales Queue 95,Enterprise,Chat
+300,Support Queue 96,Consumer,Voice
+301,Retention Queue 97,Business,Chat
+302,Billing Queue 98,Enterprise,Voice
+303,Customer Care Queue 99,Consumer,Chat
+304,Sales Queue 100,Business,Voice
+305,Support Queue 101,Enterprise,Chat
+306,Retention Queue 102,Consumer,Voice
+307,Billing Queue 103,Business,Chat
+308,Customer Care Queue 104,Enterprise,Voice
+309,Sales Queue 105,Consumer,Chat
+310,Support Queue 106,Business,Voice
+311,Retention Queue 107,Enterprise,Chat
+312,Billing Queue 108,Consumer,Voice
+313,Customer Care Queue 109,Business,Chat
+314,Sales Queue 110,Enterprise,Voice
+315,Support Queue 111,Consumer,Chat
+316,Retention Queue 112,Business,Voice
+317,Billing Queue 113,Enterprise,Chat
+318,Customer Care Queue 114,Consumer,Voice
+319,Sales Queue 115,Business,Chat
+320,Support Queue 116,Enterprise,Voice
+321,Retention Queue 117,Consumer,Chat
+322,Billing Queue 118,Business,Voice
+323,Customer Care Queue 119,Enterprise,Chat
+324,Sales Queue 120,Consumer,Voice
+325,Support Queue 121,Business,Chat
+326,Retention Queue 122,Enterprise,Voice
+327,Billing Queue 123,Consumer,Chat
+328,Customer Care Queue 124,Business,Voice
+329,Sales Queue 125,Enterprise,Chat
+330,Support Queue 126,Consumer,Voice
+331,Retention Queue 127,Business,Chat
+332,Billing Queue 128,Enterprise,Voice
+333,Customer Care Queue 129,Consumer,Chat
+334,Sales Queue 130,Business,Voice
+335,Support Queue 131,Enterprise,Chat
+336,Retention Queue 132,Consumer,Voice
+337,Billing Queue 133,Business,Chat
+338,Customer Care Queue 134,Enterprise,Voice
+339,Sales Queue 135,Consumer,Chat
+340,Support Queue 136,Business,Voice
+341,Retention Queue 137,Enterprise,Chat
+342,Billing Queue 138,Consumer,Voice
+343,Customer Care Queue 139,Business,Chat
+344,Sales Queue 140,Enterprise,Voice
+345,Support Queue 141,Consumer,Chat
+346,Retention Queue 142,Business,Voice
+347,Billing Queue 143,Enterprise,Chat
+348,Customer Care Queue 144,Consumer,Voice
+349,Sales Queue 145,Business,Chat
+350,Support Queue 146,Enterprise,Voice
